@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find:*)",
+      "Bash(dir:*)",
+      "Bash(cat:*)",
+      "Bash(node scripts/seed.js:*)",
+      "Bash(curl:*)",
+      "Bash(findstr:*)",
+      "Bash(if not exist uploads mkdir uploads)",
+      "Bash(git init:*)"
+    ]
+  }
+}
